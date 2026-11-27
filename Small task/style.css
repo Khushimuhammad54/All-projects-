@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+img{
+  width:50px;
+  border: 1px solid rgb(111, 0, 255);
+  border-radius: 50px ;
+}
+/* TASK: Centering a container on the screen */
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #eef2f6;
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  min-height: 100vh;       /* Full screen height */
+}
+
+/* TASK: Padding, border-radius, and box-shadow on the card */
+.profile-card {
+  background-color: #ffffff;
+  width: 340px;
+  padding: 32px 24px;                      /* Inner spacing */
+  border-radius: 16px;                     /* Rounded card corners */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* Soft drop shadow */
+  text-align: center;
+}
+
+/* TASK: Circular profile picture + margin */
+.profile-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;     /* Makes square image a circle */
+  object-fit: cover;      /* Prevents image distortion */
+  margin-bottom: 16px;    /* Outer spacing below image */
+  border: 3px solid #2563eb;
+}
+
+/* TASK: Margin for text spacing */
+h1 {
+  font-size: 24px;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 15px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+/* TASK: Padding, margin, and border-radius on links */
+.social-links a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 10px 16px;     /* Button inner spacing */
+  margin: 4px;            /* Space between buttons */
+  border-radius: 8px;     /* Rounded button corners */
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.social-links a:hover {
+  background-color: #1d4ed8;
+}
+

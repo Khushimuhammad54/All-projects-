@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* TASK: Background color & readable base typography */
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  line-height: 1.7; /* Generous vertical space between lines */
+  font-size: 18px;
+}
+
+/* Header styling */
+.hero {
+  background-color: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  padding: 60px 20px;
+}
+@media(min-wedth:500px){
+
+}
+#image{
+
+
+  width: 150px;
+  height: auto;
+  border-radius: 50%;
+  position: relative;
+  right: 10%;
+  margin-bottom: 40px;
+border-color: #0284c7;
+box-shadow: red;
+}
+h1 {
+  font-family: system-ui, sans-serif;
+  font-size: 36px;
+  letter-spacing: 0.5px; /* Subtle spacing between letters */
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #cbd5e1;
+  font-size: 18px;
+  font-style: italic;
+}
+
+/* TASK: Max-width for comfortable line length */
+.container {
+  max-width: 720px;
+  margin: 40px auto; /* Centers the column horizontally */
+  padding: 0 20px;
+}
+
+/* Section cards for visual separation */
+section {
+  background-color: #ffffff;
+  padding: 28px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  border-left: 4px solid #0284c7;
+}
+
+/* Heading hierarchy */
+h2 {
+  font-family: system-ui, sans-serif;
+  font-size: 24px;
+  color: #0f172a;
+  letter-spacing: -0.3px;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-family: system-ui, sans-serif;
+  font-size: 18px;
+  color: #334155;
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+p {
+  margin-bottom: 14px;
+}
+
+/* Ordered & Unordered List spacing */
+ol, ul {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #e2e8f0;
+  color: #475569;
+  font-size: 15px;
+}
+
+footer a {
+  color: #0284c7;
+  font-weight: bold;
+}

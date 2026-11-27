@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushi | Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<script src="script.js"></script>
+</body>
+</html>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Khushi<span>.dev</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+      <div class="container">
+        <h1>Hi, I'm Khushi Muhamamd.</h1>
+        <p>I build fast, accessible, and responsive websites using clean HTML and CSS.</p>
+        <a href="#projects" class="btn">View My Work</a>
+      </div>
+    </section>
+
+    <!-- Projects Grid Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-grid">
+          
+          <article class="card">
+            <h3>E-Commerce Landing Page</h3>
+            <p>A responsive product showcase built with CSS Grid and custom animations.</p>
+            <a href="#" class="card-link">Live Demo &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Restaurant Menu UI</h3>
+            <p>Clean typographic layout featuring categorized dishes and mobile-first styling.</p>
+            <a href="#" class="card-link">Live Demo &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>SaaS Pricing Table</h3>
+            <p>Three-tier comparison layout utilizing Flexbox alignment and hover states.</p>
+            <a href="#" class="card-link">Live Demo &rarr;</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+<!-- AI Chatbot -->
+<div class="chatbot">
+
+    <button class="chatbot-button" onclick="toggleChat()">
+        <span>💬</span> AI Assistant
+    </button>
+
+    <div class="chat-window" id="chatWindow">
+
+        <div class="chat-header">
+            <h3>AI Assistant</h3>
+            <button onclick="toggleChat()">✕</button>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="bot-message">
+                Hello! Welcome to our website.
+                How can I help you?
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input
+                type="text"
+                id="userMessage"
+                placeholder="Type your message..."
+            >
+
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <form class="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="How can I help?" required></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Alex Rivera. Built with HTML5 &amp; CSS3.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pakistan School - Khushi Muhammad</title>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Interactive Navigation -->
+  <header>
+    <div class="logo-container">
+      <!-- Apni logo file ko 'logo.png' naam se folder mein rakhein -->
+      <img src="logo.png" alt="Pakistan School Logo" class="logo">
+      <h1>Pakistan School</h1>
+    </div>
+
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#home" class="nav-btn active">Home</a></li>
+        <li><a href="#about" class="nav-btn">About</a></li>
+        <li><a href="#academic-program" class="nav-btn">Academic Program</a></li>
+        <li><a href="#fees" class="nav-btn">Fee Structure</a></li>
+        <li><a href="#event" class="nav-btn">Event</a></li>
+        <li><a href="#admission" class="nav-btn">Admission</a></li>
+        <li><a href="#contact" class="nav-btn">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 1. Home (Hero Banner) Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="badge">العلم نور • Admissions Open 2026-27</span>
+      <h2>Welcome to Pakistan School</h2>
+      <p class="section-desc hero-desc">
+        At Pakistan School, we nurture young minds with modern education, discipline, and Islamic & moral values. 
+        Our campus provides a safe, inspiring, and technology-enabled environment where students grow into confident leaders.
+      </p>
+      <div class="hero-buttons">
+        <a href="#admission" class="btn-primary"><i class="fa-solid fa-pen-to-square"></i> Apply for Admission</a>
+        <a href="#fees" class="btn-secondary"><i class="fa-solid fa-money-bill-wave"></i> View Fee Structure</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. About Section -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <h2>About Pakistan School</h2>
+      <p class="section-desc">
+        Established with a vision to deliver excellence in education, Pakistan School combines experienced faculty, 
+        well-equipped science and computer laboratories, and a spacious library.
+      </p>
+
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://unsplash.com" alt="Pakistan School Campus">
+        </div>
+        <div class="about-text">
+          <h3>Building Bright Futures Every Day</h3>
+          <p>
+            We focus equally on character building, critical thinking, and co-curricular growth so every child 
+            reaches their full potential. Our modern classrooms and dedicated teachers ensure individual attention 
+            to every student from Playgroup to Matriculation.
+          </p>
+          <ul class="about-features">
+            <li><i class="fa-solid fa-circle-check"></i> Modern Science & Computer Labs</li>
+            <li><i class="fa-solid fa-circle-check"></i> Safe & Peaceful Learning Environment</li>
+            <li><i class="fa-solid fa-circle-check"></i> Focus on Spoken English & Moral Values</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <i class="fa-solid fa-user-graduate"></i>
+          <h3>1,200+</h3>
+          <p>Happy Students</p>
+        </div>
+        <div class="stat-box">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <h3>65+</h3>
+          <p>Qualified Teachers</p>
+        </div>
+        <div class="stat-box">
+          <i class="fa-solid fa-trophy"></i>
+          <h3>100%</h3>
+          <p>Board Pass Result</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Academic Program Section -->
+  <section class="programs-section" id="academic-program">
+    <div class="container">
+      <h2>Academic Programs</h2>
+      <p class="section-desc">
+        Our structured curriculum is designed according to national and modern educational standards. 
+        Click on any program below to view subjects and class details.
+      </p>
+      <div class="cards-grid">
+        <div class="card">
+          <div>
+            <i class="fa-solid fa-shapes card-icon"></i>
+            <h3>Early Years (Playgroup - KG)</h3>
+            <p>Montessori-inspired, activity-based learning focused on creativity, phonics, and social confidence.</p>
+          </div>
+          <button class="card-btn" onclick="openModal('early')">View Details <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+
+        <div class="card">
+          <div>
+            <i class="fa-solid fa-book-open card-icon"></i>
+            <h3>Primary & Middle (Class 1 - 8)</h3>
+            <p>Strong academic foundation in Science, Mathematics, English, Urdu, Islamiat, and Computer Studies.</p>
+          </div>
+          <button class="card-btn" onclick="openModal('middle')">View Details <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+
+        <div class="card">
+          <div>
+            <i class="fa-solid fa-graduation-cap card-icon"></i>
+            <h3>Matriculation (Class 9 - 10)</h3>
+            <p>Specialized Science (Biology & Computer) and Arts groups with complete board exam preparation.</p>
+          </div>
+          <button class="card-btn" onclick="openModal('matric')">View Details <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. NEW: Schools in Pakistan: Types & Fees Section (From Your Chart) -->
+  <section class="fees-section" id="fees">
+    <div class="container">
+      <h2>Schools in Pakistan: Types & Fees</h2>
+      <p class="section-desc">
+        Explore the complete fee structure across Public, Semi-Government, and Private school categories in Pakistan. 
+        Use the buttons below to filter by school type.
+      </p>
+
+      <!-- Fee Category Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" onclick="filterFees('all', this)">All Categories</button>
+        <button class="filter-btn" onclick="filterFees('public', this)">Public Schools</button>
+        <button class="filter-btn" onclick="filterFees('semi', this)">Semi-Government</button>
+        <button class="filter-btn" onclick="filterFees('private', this)">Private Schools</button>
+      </div>
+
+      <div class="cards-grid" id="fees-grid">
+        <!-- Public Schools -->
+        <div class="fee-card" data-fee-cat="public">
+          <span class="fee-badge public-badge">Public Schools</span>
+          <h3>Government & Daanish Schools</h3>
+          <p class="fee-price">FREE OF COST</p>
+          <ul class="fee-details">
+            <li><i class="fa-solid fa-check"></i> Government Schools</li>
+            <li><i class="fa-solid fa-check"></i> Daanish Schools</li>
+            <li><i class="fa-solid fa-check"></i> Free Education & Textbooks</li>
+          </ul>
+        </div>
+
+        <!-- Semi-Government: Defence Led / PPP (Per Month) -->
+        <div class="fee-card" data-fee-cat="semi">
+          <span class="fee-badge semi-badge">Semi-Government</span>
+          <h3>APS, Fazaia & Bahria Schools</h3>
+          <p class="fee-price">Rs. 3,000 – 7,000 <span>/ Month</span></p>
+          <ul class="fee-details">
+            <li><i class="fa-solid fa-check"></i> Defence Led Schools</li>
+            <li><i class="fa-solid fa-check"></i> Public-Private Partnerships</li>
+            <li><i class="fa-solid fa-check"></i> Standard Monthly Fee Plan</li>
+          </ul>
+        </div>
+
+        <!-- Semi-Government: Cadet Colleges (Per Term) -->
+        <div class="fee-card" data-fee-cat="semi">
+          <span class="fee-badge semi-badge">Semi-Government</span>
+          <h3>Cadet Colleges & Schools</h3>
+          <p class="fee-price">Rs. 35,000 – 45,000 <span>/ Term</span></p>
+          <ul class="fee-details">
+            <li><i class="fa-solid fa-check"></i> Defence & PPP Cadet Colleges</li>
+            <li><i class="fa-solid fa-check"></i> Boarding & Leadership Training</li>
+            <li><i class="fa-solid fa-check"></i> Term-Wise Fee Structure</li>
+          </ul>
+        </div>
+
+        <!-- Private: Low-Cost -->
+        <div class="fee-card" data-fee-cat="private">
+          <span class="fee-badge private-badge">Private • Low-Cost</span>
+          <h3>Low-Cost Private Schools</h3>
+          <p class="fee-price">Rs. 0 – 1,500 <span>/ Month</span></p>
+          <ul class="fee-details">
+            <li><i class="fa-solid fa-check"></i> Bostan-e-Ilm Schools</li>
+            <li><i class="fa-solid fa-check"></i> Akhuwat School System</li>
+            <li><i class="fa-solid fa-check"></i> Affordable Community Education</li>
+          </ul>
+        </div>
+
+        <!-- Private: Medium-Cost -->
+        <div class="fee-card" data-fee-cat="private">
+          <span class="fee-badge private-badge">Private • Medium-Cost</span>
+          <h3>Medium-Cost Private Schools</h3>
+          <p class="fee-price">Rs. 1,500 – 8,000 <span>/ Month</span></p>
+          <ul class="fee-details">
+            <li><i class="fa-solid fa-check"></i> The Educators & Allied Schools</li>
+            <li><i class="fa-solid fa-check"></i> Punjab Group of Schools</li>
+            <li><i class="fa-solid fa-check"></i> Modern Labs & Smart Classes</li>
+          </ul>
+        </div>
+
+        <!-- Private: High-Cost -->
+        <div class="fee-card" data-fee-cat="private">
+          <span class="fee-badge private-badge">Private • High-Cost</span>
+          <h3>High-Cost Private Schools</h3>
+          <p class="fee-price">Rs. 8,000+ <span>/ Month</span></p>
+          <ul class="fee-details">
+            <li><i class="fa-solid fa-check"></i> Beaconhouse & Roots Millennium</li>

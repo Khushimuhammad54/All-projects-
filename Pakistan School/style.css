@@ -1,0 +1,611 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Header & Navigation Buttons */
+header {
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 0.9rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: contain;
+  background-color: #ffffff;
+  padding: 3px;
+  border: 2px solid #38bdf8;
+}
+
+header h1 {
+  font-size: 1.45rem;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  display: inline-block;
+  background-color: #334155;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: bold;
+  border: 1px solid #475569;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border-color: #38bdf8;
+  transform: translateY(-2px);
+}
+
+/* Action Buttons */
+.btn-primary {
+  display: inline-block;
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 0.8rem 1.6rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0284c7;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  display: inline-block;
+  background-color: transparent;
+  color: #ffffff;
+  padding: 0.8rem 1.6rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  border: 2px solid #ffffff;
+  transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+/* Hero Banner */
+.hero {
+  min-height: 82vh;
+  background: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.72)),
+              url('https://unsplash.com');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 2rem 1.5rem;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.hero-desc {
+  color: #e2e8f0 !important;
+  margin-bottom: 2rem !important;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Sections & Containers */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.1rem;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.section-desc {
+  text-align: center;
+  font-size: 1.08rem;
+  color: #475569;
+  line-height: 1.75;
+  max-width: 780px;
+  margin: 0 auto 2.5rem auto;
+}
+
+/* About Section */
+.about-section {
+  background-color: #ffffff;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  object-fit: cover;
+}
+
+.about-text h3 {
+  font-size: 1.6rem;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  color: #475569;
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+}
+
+.about-features {
+  list-style: none;
+}
+
+.about-features li {
+  color: #1e293b;
+  font-weight: bold;
+  margin-bottom: 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.about-features i {
+  color: #0284c7;
+  font-size: 1.1rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.stat-box {
+  background-color: #f8fafc;
+  padding: 1.8rem;
+  border-radius: 8px;
+  text-align: center;
+  border-bottom: 4px solid #38bdf8;
+  transition: transform 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+}
+
+.stat-box i {
+  font-size: 2rem;
+  color: #0284c7;
+  margin-bottom: 0.5rem;
+}
+
+.stat-box h3 {
+  font-size: 1.8rem;
+  color: #1e293b;
+}
+
+.stat-box p {
+  color: #64748b;
+  font-weight: bold;
+}
+
+/* Academic Programs & Fee Structure Sections */
+.programs-section {
+  background-color: #f8fafc;
+}
+
+.fees-section {
+  background-color: #f1f5f9;
+}
+
+.events-section {
+  background-color: #ffffff;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.5rem;
+}
+
+.card,
+.fee-card {
+  background-color: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-top: 4px solid #38bdf8;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.fee-card {
+  border-top-color: #854d0e;
+  justify-content: flex-start;
+}
+
+.card:hover,
+.fee-card:hover,
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+
+.fee-badge {
+  display: inline-block;
+  padding: 0.3rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-bottom: 0.9rem;
+  align-self: flex-start;
+  text-transform: uppercase;
+}
+
+.public-badge {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.semi-badge {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.private-badge {
+  background-color: #e0f2fe;
+  color: #075985;
+}
+
+.fee-card h3 {
+  font-size: 1.25rem;
+  color: #1e293b;
+  margin-bottom: 0.6rem;
+}
+
+.fee-price {
+  font-size: 1.55rem;
+  font-weight: bold;
+  color: #854d0e;
+  margin-bottom: 1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.fee-price span {
+  font-size: 0.95rem;
+  color: #64748b;
+  font-weight: normal;
+}
+
+.fee-details {
+  list-style: none;
+}
+
+.fee-details li {
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 0.55rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fee-details i {
+  color: #16a34a;
+}
+
+/* Events Card */
+.event-card {
+  background-color: #f8fafc;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.event-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.event-body {
+  padding: 1.5rem;
+}
+
+.card-icon {
+  font-size: 2.2rem;
+  color: #0284c7;
+  margin-bottom: 1rem;
+}
+
+.card h3,
+.event-card h3 {
+  font-size: 1.25rem;
+  color: #1e293b;
+  margin-bottom: 0.7rem;
+}
+
+.card p,
+.event-card p {
+  color: #475569;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.card-btn {
+  margin-top: 1.2rem;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: 0.3s ease;
+}
+
+.card-btn:hover {
+  background-color: #0284c7;
+  color: #ffffff;
+}
+
+/* Filter Buttons */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background-color: #e2e8f0;
+  color: #1e293b;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.event-date {
+  display: inline-block;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  margin-bottom: 0.8rem;
+}
+
+/* Admission Form & Confirmation */
+.admission-section {
+  background-color: #f8fafc;
+}
+
+.admission-form,
+.success-box {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.success-box {
+  text-align: center;
+  border-top: 5px solid #10b981;
+}
+
+.success-box i {
+  font-size: 3.5rem;
+  color: #10b981;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: bold;
+  color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 0.95rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+/* Contact Us Section */
+.contact-section {
+  background-color: #ffffff;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.contact-info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background-color: #f8fafc;
+  padding: 1.2rem;
+  border-radius: 8px;
+  border-left: 4px solid #38bdf8;
+}
+
+.contact-item i {
+  font-size: 1.4rem;
+  color: #0284c7;
+  margin-top: 3px;
+}
+
+.contact-item h4 {
+  color: #1e293b;
+  margin-bottom: 0.3rem;
+}
+
+.contact-item p {
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.contact-form {
+  background-color: #f8fafc;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.contact-form h3 {
+  color: #1e293b;
+  margin-bottom: 1.2rem;
+}
+
+.contact-feedback {
+  margin-top: 1rem;
+  color: #059669;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Modal Popup */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+}
